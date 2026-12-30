@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Jin Quan
 
-<!--
-**gjqm-wjq/gjqm-wjq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Year 2 Electronic & Computer Engineering student at Nanyang Polytechnic. I studied AI at ITE before this.
 
-Here are some ideas to get you started:
+**Looking for:** a software internship from March 2027
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [Smart Plant Care Assistant](https://github.com/gjqm-wjq/smart-plant-care-assistant): group project with 4 BeagleBone boards and a live Flask dashboard ([video](https://youtu.be/Gkh5MlAteo4))
+- [Banking ATM](https://github.com/gjqm-wjq/BankingATM): C# desktop app with a MySQL database
+- [Movie Review Sentiment](https://github.com/gjqm-wjq/NLP-Essentials-Project-Sentiment-Analysis-on-Movie-Reviews): tells if a review is positive or negative, 85% accuracy
+
+## What I use
+
+Python, C, C#, JavaScript, SQL, Flask, Arduino, BeagleBone
+
+[LinkedIn](https://www.linkedin.com/in/goh-jin-quan-marcus)
