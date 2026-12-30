@@ -1,4 +1,4 @@
-# Hi, I'm Jin Quan
+# Hi, I'm Marcus
 
 I'm a Year 2 Electronic & Computer Engineering student at Nanyang Polytechnic. I studied AI at ITE before this.
 
